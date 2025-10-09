@@ -118,18 +118,20 @@ aside {
   background-color: rgb(39, 7, 70);
   padding: 40px;
   margin-left: 130px;
-  margin-right: 130px;
+  margin-right: 200px;
   margin-top: 70px;
 }
 
 .div .h5 {
   width: 58%;
-  font-size: 45px;
+  font-size: 40px;
   color: white;
 }
 
 .b3 {
   border: none;
+  padding-bottom: -30px;
+  padding-top: -30px;
 }
 
 .b3 a {
@@ -178,18 +180,22 @@ aside .b33 {
   color: rgb(99, 98, 99);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   text-transform: uppercase;
-  font-size: 14px;
+  font-size: 10px;
 }
 
 .div1 ul li a:hover {
   text-decoration: 1px underline rgb(5, 5, 5);
 }
 
-@media only screen and (max-width:850px) {
-  *{
-    flex-direction: row;
-  }
+  .header .d2 {
+display: flex;
+align-items: center;
+justify-content: space-around;
+padding-left: -50px;
+}
 
+@media only screen and (max-width:850px) {
+  
   nav ul li {
   list-style: none;
   display: inline;
@@ -201,6 +207,10 @@ aside .b33 {
 
 .ham {
   display:inline;
+}
+
+nav button {
+  display: none;
 }
 
 button {
@@ -218,8 +228,9 @@ button a {
 
 header {
   background-color: rgb(39, 7, 70);
-  margin-top: 10px;
-  /* flex-direction: column-reverse; */
+  padding-top: 10px;
+  margin-top: 20px;
+  flex-direction: column;
 }
 
 main {
@@ -305,9 +316,15 @@ aside {
   margin-top: 40px;
 }
 
+aside .div3 .h5 {
+  font-size: 36px;
+}
+
 .div .h5 {
-  font-size: 14px;
+  width: 90%;
+  font-size: 24px;
   color: white;
+  margin-bottom: 10px;
 }
 
 .b3 {
@@ -326,8 +343,27 @@ aside {
   margin-top: 30px;
 
 }
-.header .div22 {
-  display:inline;
+.header .div2 {
+  display: block;
+  padding-left: 30px;
+  margin-left: 30px;
+}
+
+.header .m1 .h44 {
+  font-size: 18px;
+}
+
+.header .m1 .div1 {
+  flex-direction: column;
+  align-items: center;
+}
+
+.div1 a {
+  text-decoration: none;
+  color: rgb(99, 98, 99);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-transform: uppercase;
+  font-size: 14px;
 }
 
 }
